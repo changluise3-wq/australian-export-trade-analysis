@@ -221,6 +221,12 @@ australian-export-trade-analysis
 
 ---
 
+## Note
+
+This project was developed using Tableau during university coursework. As the Tableau student licence has expired, the workbook is provided in .twb format together with the dataset, report, and dashboard screenshots for reference.
+
+---
+
 ## Author
 
 **Luise Chang**
